@@ -6,4 +6,4 @@ __pycache__/
 .vscode/
 .streamlit/secrets.toml
 .env
-Output/
+Output/Dataset/IPL.csv 
